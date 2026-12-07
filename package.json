@@ -41,7 +41,7 @@
     "mf-hosting": "^3.1.6",
     "npm-pkgbuild": "^22.3.19",
     "semantic-release": "^26.0.1",
-    "wrangler": "^4.171.1"
+    "wrangler": "^4.171.0"
   },
   "optionalDependencies": {
     "sd-daemon": "^2.0.1"
